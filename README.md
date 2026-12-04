@@ -36,8 +36,7 @@
 
 <br/>
 
-<img height="165" alt="Estatísticas" src="https://github-readme-stats.vercel.app/api?username=Nico-Nascimento&show_icons=true&hide_border=false&bg_color=14100c&title_color=c9a45c&icon_color=c9a45c&text_color=e6d8b8&border_color=7a5f2c&locale=pt-br"/>
-<img height="165" alt="Linguagens" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nico-Nascimento&layout=compact&bg_color=14100c&title_color=c9a45c&text_color=e6d8b8&border_color=7a5f2c&locale=pt-br"/>
+<img src="./assets/cronicas.svg" width="100%" alt="Estatísticas do GitHub"/>
 
 <br/><br/>
 
